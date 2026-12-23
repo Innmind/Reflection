@@ -10,8 +10,12 @@ use Innmind\Type\{
 
 final class ReflectionType
 {
+    /** @var Type<mixed> */
     private Type $type;
 
+    /**
+     * @param Type<mixed> $type
+     */
     private function __construct(Type $type)
     {
         $this->type = $type;
@@ -25,6 +29,9 @@ final class ReflectionType
         return new self(Build::fromReflection($type));
     }
 
+    /**
+     * @return Type<mixed>
+     */
     public function type(): Type
     {
         return $this->type;

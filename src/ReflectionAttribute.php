@@ -5,8 +5,12 @@ namespace Innmind\Reflection;
 
 final class ReflectionAttribute
 {
+    /** @var \ReflectionAttribute<*> */
     private \ReflectionAttribute $attribute;
 
+    /**
+     * @param \ReflectionAttribute<*> $attribute
+     */
     private function __construct(\ReflectionAttribute $attribute)
     {
         $this->attribute = $attribute;
@@ -14,6 +18,8 @@ final class ReflectionAttribute
 
     /**
      * @internal
+     *
+     * @param \ReflectionAttribute<*> $attribute
      */
     public static function of(\ReflectionAttribute $attribute): self
     {
